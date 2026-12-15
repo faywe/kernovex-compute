@@ -1,0 +1,89 @@
+original_path,bytes,disposition,reason
+.github/workflows/publish.yml,413,excluded/replaced,unverified rights or legacy executable/dependency material
+.github/workflows/smoketest.yml,862,excluded/replaced,unverified rights or legacy executable/dependency material
+.gitignore,190,retained/modified or renamed,core source or required notice; see provenance
+LICENSE,11357,retained/modified or renamed,core source or required notice; see provenance
+NOTICES.md,2282,retained/modified or renamed,core source or required notice; see provenance
+README.md,6242,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/architecture.png,3720860,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-1.png,136846,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-10.png,80112,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-11.png,97922,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-2.png,27140,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-3.png,457029,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-4.png,118534,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-5.png,90858,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-6.png,40905,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-7.png,131786,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-8.png,122272,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image-9.png,42578,excluded/replaced,unverified rights or legacy executable/dependency material
+docs/static/image.png,73683,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/__init__.py,0,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/checkpoint/__init__.py,91,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/checkpoint/fsdp_checkpoint.py,3363,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/checkpoint/fsdp_utils.py,502,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/dataset/__init__.py,141,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/dataset/dataset.py,5277,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/dataset/openai.py,1913,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/experiment.py,61,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/__init__.py,0,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/cfg.py,3906,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/ci/cli.py,2055,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/ci/setup.py,4617,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/cli.py,3196,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/experiment/ast_parser.py,5833,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/experiment/builder.py,5518,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/experiment/decorator.py,4791,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/experiment/params.py,5439,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/init.py,2848,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/launch.py,2491,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/main.py,398,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/internal/util.py,1149,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/llama/__init__.py,75,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/llama/llama.py,8763,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/llama/llama_utils.py,499,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/loaders/__init__.py,37,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/loaders/llama_loader.py,2031,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/mistral/__init__.py,0,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/mistral/mistral.py,6528,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/mistral/mistral_loader.py,2942,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/mistral/mistral_utils.py,677,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/path.py,3866,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/rl/README.md,125,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/1.actor-critic.ipynb,31492,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/2.gae.ipynb,40525,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/3.ppo.ipynb,42855,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/4.acer.ipynb,44739,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/5.ddpg.ipynb,43595,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/6.td3.ipynb,44583,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/7.soft actor-critic.ipynb,47425,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/8.gail.ipynb,43926,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/9.her.ipynb,111511,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/README.md,3876,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/common/__init__.py,26,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py,4894,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/.gitignore,3082,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/Dockerfile,119,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/env,175,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/requirements.txt,93,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/src/alpaca_bf16.py,2128,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/src/alpaca_fp16.py,2230,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/project/src/dataset.py,1199,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/templates/README_md.j2,2121,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/templates/config_py.j2,407,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/templates/deploy_action.j2,1620,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/templates/experiment_action.j2,2549,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/static/templates/kill_action.j2,1538,excluded/replaced,unverified rights or legacy executable/dependency material
+higgsfield/training/__init__.py,60,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/training/grads.py,350,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/training/scaler.py,271,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/utils/__init__.py,30,retained/modified or renamed,core source or required notice; see provenance
+higgsfield/utils/flush.py,725,retained/modified or renamed,core source or required notice; see provenance
+poetry.lock,42303,excluded/replaced,unverified rights or legacy executable/dependency material
+pyproject.toml,683,retained/modified or renamed,core source or required notice; see provenance
+setup.md,5531,excluded/replaced,unverified rights or legacy executable/dependency material
+tutorial.md,6057,excluded/replaced,unverified rights or legacy executable/dependency material
+tutorials/README.md,1894,excluded/replaced,unverified rights or legacy executable/dependency material
+tutorials/chatgpt.ipynb,4297,excluded/replaced,unverified rights or legacy executable/dependency material
+tutorials/prompt_completion.ipynb,4156,excluded/replaced,unverified rights or legacy executable/dependency material
+tutorials/text_format.ipynb,1750,excluded/replaced,unverified rights or legacy executable/dependency material

@@ -1,0 +1,622 @@
+{
+  "archive_sha256": "2dc1232125becd620bebd544f6a8ac6049ad8bb13c96c86d8bb1e88ac29504ca",
+  "archive_comment": "5d133a4ce023d6dd82fdbf9e3b9f6f0b66190fde",
+  "files": [
+    {
+      "path": ".github/workflows/publish.yml",
+      "bytes": 413,
+      "sha256": "67063bbb5e5e1733f00bb88a1914f76ae81d29ca0647862648c9a122c59520ab",
+      "type": ".yml",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": ".github/workflows/smoketest.yml",
+      "bytes": 862,
+      "sha256": "efe8b9013fb7fa29ef3748f286208d708a1d1ea4d08bcfb44d2e19f5c6ab9035",
+      "type": ".yml",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 190,
+      "sha256": "e96512064cfc62179fdea256f012e540df21324f0bb5b50dee29f3ccd5b6583f",
+      "type": ".gitignore",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "type": "LICENSE",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "NOTICES.md",
+      "bytes": 2282,
+      "sha256": "a9128313c6d31b7756142d9dd1748e679626fb90224ca3196afb5c84e54e0696",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6242,
+      "sha256": "6207c6c07dc66291482ee3a6f65e6e5bde239acbdcbd45a5b2d602c64952741d",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "docs/static/architecture.png",
+      "bytes": 3720860,
+      "sha256": "9c6896336980461b8b02eacef194ad473e38b9c246389b36afdce34b7a8c0dca",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-1.png",
+      "bytes": 136846,
+      "sha256": "7bc70b4ecb933e5f47007e7e6216cb4c115bc3dd6a278c7cb9770435f7e0ff87",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-10.png",
+      "bytes": 80112,
+      "sha256": "ba5072165afab1a93a44a5c55c7546ba8644f6f0131b095f59bc1504ff89be6b",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-11.png",
+      "bytes": 97922,
+      "sha256": "2f5a72e91baa072960f05f6f42587077552a8e4d3fe5014aafaadba7a4ba22ff",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-2.png",
+      "bytes": 27140,
+      "sha256": "65e64be1f304573a23e5b67fb6a0f95f36dad1f61557b581acb2ccea929b718f",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-3.png",
+      "bytes": 457029,
+      "sha256": "c9f3cd805a7f6b1eab3b30997ed9c9b9efb5c6b0133abc53a237d7b1b2605e46",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-4.png",
+      "bytes": 118534,
+      "sha256": "b57486cc912a8959f0c9c4468f95f9a7e1968e94a15a481d87b5ffccd4fdff28",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-5.png",
+      "bytes": 90858,
+      "sha256": "e35999462f6a20cd4b3b5ef6901e697cb533fa1e334388c78934205fdfa78da0",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-6.png",
+      "bytes": 40905,
+      "sha256": "31b02a40590f4682edee03ebc4d18c0734f62b9ebed6106a6ceb783c52e2aef0",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-7.png",
+      "bytes": 131786,
+      "sha256": "97680b5d83bf903a3f5c3fe9bda08de4df156b7e2951b2bc9f6c8088bce038ce",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-8.png",
+      "bytes": 122272,
+      "sha256": "518968886285c324d232129bde8af1e683ab8a64cc9c707f2940c4b47c28b38d",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image-9.png",
+      "bytes": 42578,
+      "sha256": "8137fe2786dccf669b86fe4d2c9343ef44e942cf635895b42b221f7062dcd9a8",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "docs/static/image.png",
+      "bytes": 73683,
+      "sha256": "c1083628538cab68c769c3a0804944306e8c3aad48fa977774f21c8aba241792",
+      "type": ".png",
+      "inspection": "binary inventory only"
+    },
+    {
+      "path": "higgsfield/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/checkpoint/__init__.py",
+      "bytes": 91,
+      "sha256": "4abfdae6e9ba34b8bd96421642e5bbb9267e3c0c380273c9550f447c1e9d8c55",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/checkpoint/fsdp_checkpoint.py",
+      "bytes": 3363,
+      "sha256": "f7f0db2095331b1ea13e8f12af55358c1983fa7e7edef52ccd5d2881cc412f57",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/checkpoint/fsdp_utils.py",
+      "bytes": 502,
+      "sha256": "15ade7f3005edfbf7826863c82288f300670adaa39d0076ceadce9ee8bb57c67",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/dataset/__init__.py",
+      "bytes": 141,
+      "sha256": "e6c1ae522952db7d2454115f8ca8121aec6bf046de3f9e5567f7f623eb493297",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/dataset/dataset.py",
+      "bytes": 5277,
+      "sha256": "66a4e0c88527f2401dad58ec0ae7f19abc4864013a23feee1f9c0a62b6144d2e",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/dataset/openai.py",
+      "bytes": 1913,
+      "sha256": "d7789e8a2e160c15ba93cb91ad665d3a84d0d31ffab1055ffbdd5970b6dd6cc3",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/experiment.py",
+      "bytes": 61,
+      "sha256": "543b9de2bfbbece13cca23ef1c597831f1935ff5c7a03fa0b2478c7635f74efb",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/cfg.py",
+      "bytes": 3906,
+      "sha256": "724c3dc94c8ccc9ccba8e3f34284533bd86e91f4e31bfdbbbbaf85dc9aae255d",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/ci/cli.py",
+      "bytes": 2055,
+      "sha256": "68aa7ab840df09986e68e76dad2c9bea55196751a7d9628f52f6591a79ffe887",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "bytes": 4617,
+      "sha256": "6a6dc6290770d265f9662cdcd13d4c8c20ab42c249924d1c51b6250ed0f5c6ec",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/cli.py",
+      "bytes": 3196,
+      "sha256": "bcf9080082e3d8cb6e3305cd7139f19d78687bb559213c78da31ac966985f097",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/experiment/ast_parser.py",
+      "bytes": 5833,
+      "sha256": "3165fb0d85896c228467e2497381a16ef7f0ab0bacfd7841cf04d8a12bde98ac",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/experiment/builder.py",
+      "bytes": 5518,
+      "sha256": "a61ba39238e222700a0f2d30fd492afcfa29c49c41effec9b68e24731d9984d5",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/experiment/decorator.py",
+      "bytes": 4791,
+      "sha256": "6147104d9bb6464a3c5ef2fc8465e0b8cd631140b8035a95c9f2d5ecbb67db09",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/experiment/params.py",
+      "bytes": 5439,
+      "sha256": "bc201c54a0067b97704b363d968bb57c389525917ba66514cf155f07a722a927",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/init.py",
+      "bytes": 2848,
+      "sha256": "40fd45bd5aa5bcf1cfb7c5539acdf0a494f7ede031aa499626382acca41cb057",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/launch.py",
+      "bytes": 2491,
+      "sha256": "9ea38aaaa4c160d798f8f0f54e780eb38a8e8a452c5869aa466f6388b09716f5",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/main.py",
+      "bytes": 398,
+      "sha256": "509b1690e8b22dcd673ffcd9ab861fe3eac355050f0dafdfb954d051523ba766",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/internal/util.py",
+      "bytes": 1149,
+      "sha256": "a74e9344085238d31dc5644c23f7ee1f01fcc769e7b4eae5900d55c3f7f1598a",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/llama/__init__.py",
+      "bytes": 75,
+      "sha256": "6ed7469fa1389d49616c514566ae6789606c9bbee6efdd4541ebb0c89050803d",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/llama/llama.py",
+      "bytes": 8763,
+      "sha256": "2f9f72ee6afddab4dce42cfed9db25bff2ad1644290e0363b8df343de1b2f7ac",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/llama/llama_utils.py",
+      "bytes": 499,
+      "sha256": "9b9f0a911e5416e17c4b0370b556a28e1c1276bb1b591d314688103aa5cebafd",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/loaders/__init__.py",
+      "bytes": 37,
+      "sha256": "68a02f7c152097cacab83dfbb2df4f23bc82d9faddc710c9c10d7a2838da2dce",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/loaders/llama_loader.py",
+      "bytes": 2031,
+      "sha256": "9ee0e81cc21061d557123d37ada028b5cebd59ce3bc7c6aac5a159b842cd992e",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/mistral/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/mistral/mistral.py",
+      "bytes": 6528,
+      "sha256": "6b53103145026d8d4186b4fc9f1214c7f895ad4ec753edcff44c576fce04ac6c",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/mistral/mistral_loader.py",
+      "bytes": 2942,
+      "sha256": "c317fd53f9529cd84e2972628210825e886a5e7bb409c892eca117ac917fe9af",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/mistral/mistral_utils.py",
+      "bytes": 677,
+      "sha256": "ed09e7448a9d68bc65c191c388c2ea68323d996d67200599a8cc0621023f0356",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/path.py",
+      "bytes": 3866,
+      "sha256": "9b468d73bc6759f5acacc7b47bd4150ad6833d7169c9e0d55d2235e24756a63e",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/README.md",
+      "bytes": 125,
+      "sha256": "2f9fce5d81f03ec6ff9a1a81e73f6f1e6a423b7412078d7f79d3616651fc0bf0",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/1.actor-critic.ipynb",
+      "bytes": 31492,
+      "sha256": "c0685d35f367cc95fe36b8919d84731d2a32534b67e1e309d205ebb1b9cf7e3d",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/2.gae.ipynb",
+      "bytes": 40525,
+      "sha256": "9835dabc9437a2fce360bce8993e49bcb299e02e9b15b8b521cdb8caf342ad09",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/3.ppo.ipynb",
+      "bytes": 42855,
+      "sha256": "cf35c2f46935af079b5474023ab0724e09a5bf7e7fb7b0f71a0a16a79852463b",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/4.acer.ipynb",
+      "bytes": 44739,
+      "sha256": "da7a27966fb69c74cb6cfac9c5a0c69019b264e6efc5962884d022144adb806a",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/5.ddpg.ipynb",
+      "bytes": 43595,
+      "sha256": "b277382ee6077853be07c81637cbba85408e9c4ed08946cf8c903f3bef91b38c",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/6.td3.ipynb",
+      "bytes": 44583,
+      "sha256": "da4b07244b62f9d6a2623e249bd61089c18235bed632621ba3d90e8490446ea5",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/7.soft actor-critic.ipynb",
+      "bytes": 47425,
+      "sha256": "6dd90f18ee827be77d6d7cdce8d89e720afe1030ba942bc7f45b668585f59925",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/8.gail.ipynb",
+      "bytes": 43926,
+      "sha256": "a1eab3d85a0ccddd1d068ee95aa787b0776a92552f71e1cce0f5c094a03f4a21",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/9.her.ipynb",
+      "bytes": 111511,
+      "sha256": "898f0a64a747770bd49a584efa2885885145eb899c1d1cc804f45dd193ca8cad",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/README.md",
+      "bytes": 3876,
+      "sha256": "ca47405d22c19030a8292e760785d32928020dd4be8e16827e866ef39bdd8565",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/common/__init__.py",
+      "bytes": 26,
+      "sha256": "791b764f3d7e293e0a2a4aefb4d247f7d8a73f449b444127e454f0124c81bf03",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py",
+      "bytes": 4894,
+      "sha256": "038f6d324fa05dde43c7a887189cfab6b109021a2e0edfc2ccd7e844b6f052d5",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/.gitignore",
+      "bytes": 3082,
+      "sha256": "c71ad04777135b77943ae3010d9ddcfd28f6527be5072b7bbd3edc2d09489777",
+      "type": ".gitignore",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/Dockerfile",
+      "bytes": 119,
+      "sha256": "026d6eb3a0780393dd22140d440096ce0e3c27e9c8f7c48132d422f3f3640388",
+      "type": "Dockerfile",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/env",
+      "bytes": 175,
+      "sha256": "bc91e5bc2ee860398b1700a14a5ba7b50064f42500336ce837e0c29e9154147f",
+      "type": "env",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/requirements.txt",
+      "bytes": 93,
+      "sha256": "7b5f24afcad4352d3bdc3db2d0cff217275a45e28ad179849d94a48447d6c7dc",
+      "type": ".txt",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/src/alpaca_bf16.py",
+      "bytes": 2128,
+      "sha256": "4164b90549b647a83723c78460aadad4b7d4f1c67ab266315563c9961eec706d",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/src/alpaca_fp16.py",
+      "bytes": 2230,
+      "sha256": "4b2427c678dff4934c5bcca10ab13a3340360b4230d976957fb5eaef2840bd3b",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/project/src/dataset.py",
+      "bytes": 1199,
+      "sha256": "2c2d6c0c4dcff1ceff00f41133aa44be5e13afd42790fb83c402835e12ae1995",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/templates/README_md.j2",
+      "bytes": 2121,
+      "sha256": "6d02252d3f175dbc5b82c167fa94a20e61223f0f0ae018883461a226ac09fc9a",
+      "type": ".j2",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/templates/config_py.j2",
+      "bytes": 407,
+      "sha256": "3f8df4fdacdf0aaa3303ac8f1f70e72c796e83a9bdcb7e7e31599b783c32c631",
+      "type": ".j2",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/templates/deploy_action.j2",
+      "bytes": 1620,
+      "sha256": "d5d3f976fa225d554fb16afe791c8ca38ef61f24bf56eb0a393ac162cb4ec0e6",
+      "type": ".j2",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/templates/experiment_action.j2",
+      "bytes": 2549,
+      "sha256": "141f3f348edb84e48efd56a0143460b0919c80c082aeeb09a5e76edb3ec7d203",
+      "type": ".j2",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/static/templates/kill_action.j2",
+      "bytes": 1538,
+      "sha256": "c19424bb98b1bca126e513e3b0d335403652099e8be960f019751dea57318345",
+      "type": ".j2",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "higgsfield/training/__init__.py",
+      "bytes": 60,
+      "sha256": "f89d033e9014530eea2ae3361a62981f3ef1b0a1dfb7300cb03986e2c1214c2e",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/training/grads.py",
+      "bytes": 350,
+      "sha256": "511eb5cdc2c7379dcfafe259ba9e4f1b9c500d2e6debee256a522a1ffdf3dfa4",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/training/scaler.py",
+      "bytes": 271,
+      "sha256": "bd5da09bbede046373a1094d9b5269bd0fb09bcdf1572f4c7e32b041703fb7a4",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/utils/__init__.py",
+      "bytes": 30,
+      "sha256": "b3e2181c81148385bb159baa4815338222aebbdb6a7431c7f0cd4eaf5ea44b2e",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "higgsfield/utils/flush.py",
+      "bytes": 725,
+      "sha256": "2c87fdfb47fde405068c49ddb03ed2c9b52e1c254b9f2977d4129e2868cdaab7",
+      "type": ".py",
+      "inspection": "AST and text pattern scan"
+    },
+    {
+      "path": "poetry.lock",
+      "bytes": 42303,
+      "sha256": "5a3145e5f5a4749673a2ebbd0db387ec3c0747d92cb13d5e45c82793a4461597",
+      "type": ".lock",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 683,
+      "sha256": "fc4845e6c45adda4c2a5d1412cff805f6d9ce45b60596037538e3eb92f8cc7a3",
+      "type": ".toml",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "setup.md",
+      "bytes": 5531,
+      "sha256": "fe651a3aded503fea274e9362089fafd97f211f2998c685b4353fa9007c3cb37",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "tutorial.md",
+      "bytes": 6057,
+      "sha256": "e8972c65593a49058aaa1936dc732aa1126fa9f5d6587e58341d4281eae37a6f",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "tutorials/README.md",
+      "bytes": 1894,
+      "sha256": "bd5092810c8879b67b151872a88e9931ef87ddcc7d58a26349ae80c472b6adea",
+      "type": ".md",
+      "inspection": "text pattern scan"
+    },
+    {
+      "path": "tutorials/chatgpt.ipynb",
+      "bytes": 4297,
+      "sha256": "c0d77796b6835c44684866f6b5a585b070039c9ff31ccc1bb12f0baade5b812a",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "tutorials/prompt_completion.ipynb",
+      "bytes": 4156,
+      "sha256": "b9f3329e316a440828aebb387bfca98aa1c7eaaad032edd46a9b94823700374e",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    },
+    {
+      "path": "tutorials/text_format.ipynb",
+      "bytes": 1750,
+      "sha256": "7300d0e81ef9456cbabf224f6298a8ede162e8c182778b2a4adc43576b587572",
+      "type": ".ipynb",
+      "inspection": "JSON and cell-source pattern scan"
+    }
+  ]
+}

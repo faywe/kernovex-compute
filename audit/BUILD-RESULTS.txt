@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/kernovex-work/kernovex-compute
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: kernovex-compute
+  Building wheel for kernovex-compute (pyproject.toml): started
+  Building wheel for kernovex-compute (pyproject.toml): finished with status 'done'
+  Created wheel for kernovex-compute: filename=kernovex_compute-0.3.0-py3-none-any.whl size=29289 sha256=d0016a1ec31385223a0ee7af2019bb4df8cd21d8bba6bc606ee44b0ffd220909
+  Stored in directory: /tmp/pip-ephem-wheel-cache-n7mtzswt/wheels/81/0a/46/c80c082623734c284a5cbad2c195469f538a94e70088de3c05
+Successfully built kernovex-compute

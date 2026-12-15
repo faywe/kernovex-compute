@@ -1,0 +1,19 @@
+# Candidate inputs only. NOT a validated lock. Do not install for production.
+# Resolve and review licenses/CVEs on the target CUDA/Python platform first.
+torch
+transformers
+optimum
+accelerate
+deepspeed
+sentencepiece
+safetensors
+peft
+datasets
+wandb
+polars
+click
+pyyaml
+jinja2>=3.1.6
+python-dotenv
+cryptography>=41.0.6
+# SSH provisioning is disabled; asyncssh and its native extras are intentionally omitted.

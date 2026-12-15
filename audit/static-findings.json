@@ -1,0 +1,135 @@
+{
+  "method": "AST parsing and heuristic pattern matching; not a comprehensive code review",
+  "matches": [
+    {
+      "path": ".github/workflows/publish.yml",
+      "line": 21,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/internal/cfg.py",
+      "line": 3,
+      "category": "dynamic code loading"
+    },
+    {
+      "path": "higgsfield/internal/cfg.py",
+      "line": 50,
+      "category": "dynamic code loading"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "line": 13,
+      "category": "shell execution"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "line": 13,
+      "category": "unverified network install or mutable image"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "line": 16,
+      "category": "unverified network install or mutable image"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "line": 85,
+      "category": "SSH host verification bypass"
+    },
+    {
+      "path": "higgsfield/internal/ci/setup.py",
+      "line": 132,
+      "category": "unverified network install or mutable image"
+    },
+    {
+      "path": "higgsfield/internal/experiment/builder.py",
+      "line": 12,
+      "category": "dynamic code loading"
+    },
+    {
+      "path": "higgsfield/internal/experiment/builder.py",
+      "line": 69,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/internal/experiment/builder.py",
+      "line": 134,
+      "category": "dynamic code loading"
+    },
+    {
+      "path": "higgsfield/internal/init.py",
+      "line": 62,
+      "category": "shell execution"
+    },
+    {
+      "path": "higgsfield/internal/init.py",
+      "line": 67,
+      "category": "shell execution"
+    },
+    {
+      "path": "higgsfield/llama/llama_utils.py",
+      "line": 15,
+      "category": "unsafe deserialization or remote code"
+    },
+    {
+      "path": "higgsfield/mistral/mistral_loader.py",
+      "line": 28,
+      "category": "unsafe deserialization or remote code"
+    },
+    {
+      "path": "higgsfield/mistral/mistral_utils.py",
+      "line": 19,
+      "category": "unsafe deserialization or remote code"
+    },
+    {
+      "path": "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py",
+      "line": 94,
+      "category": "unsafe deserialization or remote code"
+    },
+    {
+      "path": "higgsfield/static/project/Dockerfile",
+      "line": 1,
+      "category": "unverified network install or mutable image"
+    },
+    {
+      "path": "higgsfield/static/templates/deploy_action.j2",
+      "line": 39,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/static/templates/deploy_action.j2",
+      "line": 48,
+      "category": "dangerous filesystem operations"
+    },
+    {
+      "path": "higgsfield/static/templates/deploy_action.j2",
+      "line": 49,
+      "category": "dangerous filesystem operations"
+    },
+    {
+      "path": "higgsfield/static/templates/experiment_action.j2",
+      "line": 35,
+      "category": "unverified network install or mutable image"
+    },
+    {
+      "path": "higgsfield/static/templates/experiment_action.j2",
+      "line": 57,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/static/templates/experiment_action.j2",
+      "line": 65,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/static/templates/kill_action.j2",
+      "line": 41,
+      "category": "workflow interpolation"
+    },
+    {
+      "path": "higgsfield/static/templates/kill_action.j2",
+      "line": 46,
+      "category": "workflow interpolation"
+    }
+  ]
+}

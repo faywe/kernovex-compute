@@ -1,0 +1,13 @@
+{
+  "status": "BLOCKED_PENDING_FULL_AUDIT",
+  "structural_checks_passed": true,
+  "failures": [],
+  "heuristic_secret_matches": [],
+  "limitations": [
+    "No online CVE resolution",
+    "No full history/secret scan",
+    "No legal clearance",
+    "No GPU/remote execution tests",
+    "No container or OS audit"
+  ]
+}

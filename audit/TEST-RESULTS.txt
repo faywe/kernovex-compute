@@ -1,0 +1,13 @@
+test_diagnostics (test_preview.PreviewTests.test_diagnostics) ... ok
+test_doctor (test_preview.PreviewTests.test_doctor) ... ok
+test_invalid_command (test_preview.PreviewTests.test_invalid_command) ... ok
+test_local_scaffold (test_preview.PreviewTests.test_local_scaffold) ... ok
+test_all_python_parses (test_preview.SourceTests.test_all_python_parses) ... ok
+test_original_license (test_preview.SourceTests.test_original_license) ... ok
+test_source_controls (test_preview.SourceTests.test_source_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK
+Created local scaffold: sample

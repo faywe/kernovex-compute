@@ -1,0 +1,173 @@
+{
+  "ast": [
+    "higgsfield/internal/experiment/ast_parser.py"
+  ],
+  "asyncio": [
+    "higgsfield/internal/ci/cli.py",
+    "higgsfield/internal/ci/setup.py"
+  ],
+  "asyncssh": [
+    "higgsfield/internal/ci/setup.py"
+  ],
+  "base64": [
+    "higgsfield/internal/ci/cli.py"
+  ],
+  "click": [
+    "higgsfield/internal/ci/cli.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/internal/main.py"
+  ],
+  "cloudpickle": [
+    "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py"
+  ],
+  "copy": [
+    "higgsfield/dataset/dataset.py"
+  ],
+  "cryptography": [
+    "higgsfield/internal/init.py"
+  ],
+  "datasets": [
+    "higgsfield/static/project/src/dataset.py"
+  ],
+  "dotenv": [
+    "higgsfield/internal/cfg.py",
+    "higgsfield/internal/experiment/builder.py"
+  ],
+  "functools": [
+    "higgsfield/llama/llama.py",
+    "higgsfield/mistral/mistral.py"
+  ],
+  "gc": [
+    "higgsfield/utils/flush.py"
+  ],
+  "higgsfield": [
+    "higgsfield/internal/ci/cli.py",
+    "higgsfield/internal/ci/setup.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/internal/experiment/builder.py",
+    "higgsfield/internal/experiment/decorator.py",
+    "higgsfield/internal/experiment/params.py",
+    "higgsfield/internal/launch.py",
+    "higgsfield/internal/main.py",
+    "higgsfield/llama/llama.py",
+    "higgsfield/llama/llama_utils.py",
+    "higgsfield/loaders/llama_loader.py",
+    "higgsfield/mistral/mistral.py",
+    "higgsfield/mistral/mistral_loader.py",
+    "higgsfield/mistral/mistral_utils.py",
+    "higgsfield/static/project/src/alpaca_bf16.py",
+    "higgsfield/static/project/src/alpaca_fp16.py"
+  ],
+  "importlib": [
+    "higgsfield/internal/cfg.py",
+    "higgsfield/internal/experiment/builder.py"
+  ],
+  "io": [
+    "higgsfield/internal/init.py"
+  ],
+  "jinja2": [
+    "higgsfield/internal/ci/setup.py",
+    "higgsfield/internal/experiment/builder.py",
+    "higgsfield/internal/init.py"
+  ],
+  "json": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py",
+    "higgsfield/internal/ci/cli.py"
+  ],
+  "multiprocessing": [
+    "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py"
+  ],
+  "multiprocessing_env": [
+    "higgsfield/rl/rl_adventure_2/common/__init__.py"
+  ],
+  "numpy": [
+    "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py"
+  ],
+  "optimum": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py",
+    "higgsfield/llama/llama.py",
+    "higgsfield/mistral/mistral.py"
+  ],
+  "os": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py",
+    "higgsfield/internal/cfg.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/internal/experiment/builder.py",
+    "higgsfield/internal/init.py",
+    "higgsfield/internal/launch.py",
+    "higgsfield/internal/util.py",
+    "higgsfield/llama/llama.py",
+    "higgsfield/mistral/mistral.py"
+  ],
+  "pathlib": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py",
+    "higgsfield/internal/cfg.py",
+    "higgsfield/internal/ci/setup.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/internal/experiment/builder.py",
+    "higgsfield/internal/init.py",
+    "higgsfield/internal/launch.py",
+    "higgsfield/internal/util.py",
+    "higgsfield/llama/llama.py",
+    "higgsfield/mistral/mistral.py",
+    "higgsfield/path.py"
+  ],
+  "pickle": [
+    "higgsfield/rl/rl_adventure_2/common/multiprocessing_env.py"
+  ],
+  "re": [
+    "higgsfield/internal/util.py"
+  ],
+  "shutil": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py"
+  ],
+  "src": [
+    "higgsfield/static/project/src/alpaca_bf16.py",
+    "higgsfield/static/project/src/alpaca_fp16.py"
+  ],
+  "subprocess": [
+    "higgsfield/internal/cfg.py"
+  ],
+  "time": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py"
+  ],
+  "torch": [
+    "higgsfield/checkpoint/fsdp_checkpoint.py",
+    "higgsfield/checkpoint/fsdp_utils.py",
+    "higgsfield/dataset/dataset.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/llama/llama.py",
+    "higgsfield/llama/llama_utils.py",
+    "higgsfield/loaders/llama_loader.py",
+    "higgsfield/mistral/mistral.py",
+    "higgsfield/mistral/mistral_loader.py",
+    "higgsfield/mistral/mistral_utils.py",
+    "higgsfield/static/project/src/alpaca_bf16.py",
+    "higgsfield/static/project/src/alpaca_fp16.py",
+    "higgsfield/training/scaler.py",
+    "higgsfield/utils/flush.py"
+  ],
+  "transformers": [
+    "higgsfield/llama/llama.py",
+    "higgsfield/llama/llama_utils.py",
+    "higgsfield/loaders/llama_loader.py",
+    "higgsfield/mistral/mistral.py",
+    "higgsfield/mistral/mistral_loader.py",
+    "higgsfield/mistral/mistral_utils.py"
+  ],
+  "typing": [
+    "higgsfield/internal/cfg.py",
+    "higgsfield/internal/ci/setup.py",
+    "higgsfield/internal/cli.py",
+    "higgsfield/internal/experiment/ast_parser.py",
+    "higgsfield/internal/experiment/builder.py",
+    "higgsfield/internal/experiment/decorator.py",
+    "higgsfield/internal/experiment/params.py",
+    "higgsfield/internal/init.py",
+    "higgsfield/internal/launch.py",
+    "higgsfield/internal/util.py"
+  ],
+  "yaml": [
+    "higgsfield/internal/experiment/params.py"
+  ]
+}

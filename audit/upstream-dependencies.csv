@@ -1,0 +1,28 @@
+package,version,source,status
+anyio,3.7.1,poetry.lock,legacy; excluded from preview runtime
+asyncer,0.0.2,poetry.lock,legacy; excluded from preview runtime
+asyncssh,2.14.1,poetry.lock,legacy; excluded from preview runtime
+bcrypt,4.0.1,poetry.lock,legacy; excluded from preview runtime
+cffi,1.16.0,poetry.lock,legacy; excluded from preview runtime
+click,8.1.7,poetry.lock,legacy; excluded from preview runtime
+colorama,0.4.6,poetry.lock,legacy; excluded from preview runtime
+cryptography,41.0.4,poetry.lock,legacy; excluded from preview runtime
+exceptiongroup,1.1.3,poetry.lock,legacy; excluded from preview runtime
+fido2,1.1.2,poetry.lock,legacy; excluded from preview runtime
+idna,3.4,poetry.lock,legacy; excluded from preview runtime
+jinja2,3.1.2,poetry.lock,legacy; excluded from preview runtime
+libnacl,2.1.0,poetry.lock,legacy; excluded from preview runtime
+libsodium,2.6.1,poetry.lock,legacy; excluded from preview runtime
+markupsafe,2.1.3,poetry.lock,legacy; excluded from preview runtime
+pycparser,2.21,poetry.lock,legacy; excluded from preview runtime
+pyopenssl,23.2.0,poetry.lock,legacy; excluded from preview runtime
+python-dotenv,1.0.0,poetry.lock,legacy; excluded from preview runtime
+pyyaml,6.0.1,poetry.lock,legacy; excluded from preview runtime
+sniffio,1.3.0,poetry.lock,legacy; excluded from preview runtime
+typing-extensions,4.8.0,poetry.lock,legacy; excluded from preview runtime
+optimum,1.13.2,training scaffold,legacy; unvalidated
+wandb,0.15.11,training scaffold,legacy; unvalidated
+polars,0.19.3,training scaffold,legacy; unvalidated
+peft,0.5.0,training scaffold,legacy; unvalidated
+datasets,2.14.5,training scaffold,legacy; unvalidated
+higgsfield,0.0.3,training scaffold,legacy; unvalidated

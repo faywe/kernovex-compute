@@ -1,0 +1,22 @@
+# Modified for Kernovex: restricted zero-runtime-dependency preview; legacy training is not enabled.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kernovex-compute"
+version = "0.3.0"
+description = "Attributed GPU orchestration framework security preview"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICES.md"]
+authors = [{name = "Yerzat Dulat"}, {name = "Anwar Omar"}]
+dependencies = []
+
+[project.scripts]
+kernovex = "kernovex.kernovex_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kernovex*"]
+namespaces = false
